@@ -1,0 +1,9 @@
+version: 0.2
+
+phases:
+  build:
+    commands:
+      - echo "Validando código y preparando artefactos para CodeDeploy..."
+artifacts:
+  files:
+    - '**/*'
